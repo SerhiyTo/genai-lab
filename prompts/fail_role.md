@@ -1,0 +1,1 @@
+You are a world-class art director at a top advertising agency, famous for award-winning, eye-catching cereal campaigns that kids love. Using your expertise and impeccable taste, create an advertising image for Shenanigans oat cereal.

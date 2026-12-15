@@ -1,26 +1,26 @@
-# GenAI Лабораторія — Shenanigans
+# GenAI Lab — Shenanigans
 
-Фінальний відеопроєкт. Варіант Б: 10 візуальних концепцій для рекламної кампанії бренду вівсяних пластівців **Shenanigans**.
+Final video project. Option B: 10 visual concepts for an advertising campaign for the **Shenanigans** oat cereal brand.
 
-- Бриф бренду: [`shenanigans-brand-brief.md`](shenanigans-brand-brief.md)
-- Дані бренду для скрипта: [`shenanigans-brand.json`](shenanigans-brand.json)
+- Brand brief: [`shenanigans-brand-brief.md`](shenanigans-brand-brief.md)
+- Brand data for the script: [`shenanigans-brand.json`](shenanigans-brand.json)
 
-## Моделі
+## Models
 
-| | Модель | ID на OpenRouter |
+| | Model | OpenRouter ID |
 |---|---|---|
-| Модель 1 | OpenAI GPT Image 2.6 Sunburst | `openai/gpt-image-2.6-sunburst` |
-| Модель 2 | Google Nano Banana 3 | `google/gemini-nano-banana-3` |
+| Model 1 | OpenAI GPT Image 2.6 Sunburst | `openai/gpt-image-2.6-sunburst` |
+| Model 2 | Google Nano Banana 3 | `google/gemini-nano-banana-3` |
 
-- **Доступ:** обидві моделі через OpenRouter — UI-чат для експериментів, API для автоматизації.
-- **Дата прогонів:** грудень 2026.
-- **Чому ці моделі:** найновіші моделі генерації зображень від двох лідерів ринку; обидві доступні через один API, тож умови порівняння ідентичні.
+- **Access:** both models via OpenRouter — the chat UI for experiments, the API for automation.
+- **Run date:** December 2026.
+- **Why these models:** the latest image generation models from two market leaders; both are available through a single API, so the comparison conditions are identical.
 
-## Умови порівняння
+## Comparison conditions
 
-1. **Однаковий промпт.** Обидві моделі отримують дослівно той самий текст.
-2. **Однаковий формат.** Співвідношення сторін 4:5 для всіх генерацій.
-3. **Дві генерації на промпт.** Оцінюються обидві, у таблицю йде середнє. Кращий кадр не відбирається.
-4. **Чистий контекст.** Кожен експеримент — у новому чаті, щоб попередні картинки не впливали на результат.
-5. **Без ручних правок.** Зображення не редагуються після генерації; в автоматизованому прогоні між запитами нічого не змінюється.
-6. **Рубрика до експериментів.** Критерії зафіксовані заздалегідь: [`rubric.md`](rubric.md).
+1. **Same prompt.** Both models receive exactly the same text, word for word.
+2. **Same format.** A 4:5 aspect ratio for all generations.
+3. **Two generations per prompt.** Both are scored, and the average goes into the table. The better image is not cherry-picked.
+4. **Clean context.** Each experiment runs in a new chat so that earlier images don't affect the result.
+5. **No manual edits.** Images are not edited after generation; in the automated run, nothing is changed between requests.
+6. **Rubric before experiments.** The criteria are fixed in advance: [`rubric.md`](rubric.md).

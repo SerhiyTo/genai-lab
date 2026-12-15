@@ -1,0 +1,37 @@
+{
+  "brand": "Shenanigans",
+  "product": "oat breakfast cereal; lines: Original, Berry, Chocolate, Honey",
+  "mood": "playful, mischievous, energetic, kind",
+  "audience": "kids 7-15 and nostalgic adults 25-40",
+  "palette": {
+    "sunny_yellow": "#FFC93C",
+    "berry_pink": "#FF4F8B",
+    "turquoise": "#2EC4B6",
+    "lime": "#9BE15D",
+    "oat_cream": "#F6E7C8"
+  },
+  "mascot": "original white, fluffy, joyful rabbit with a berry-pink scarf and turquoise sneakers; must not resemble existing cereal mascots",
+  "requirements": [
+    "product (box or bowl) is the focal point",
+    "clean space for a headline at the top",
+    "use at least 2 palette colors"
+  ],
+  "avoid": [
+    "stock-photo families and plastic smiles",
+    "dark, gloomy or desaturated tones",
+    "resemblance to existing cereal brands, logos or mascots",
+    "realistic close-up faces of children",
+    "any text other than the brand name and flavor"
+  ],
+  "defaults": {
+    "aspect_ratio": "4:5",
+    "style": "photorealistic product shot",
+    "lighting": "bright studio softbox",
+    "composition": "hero box shot, low angle"
+  },
+  "variables": {
+    "style": ["photorealistic product shot", "flat vector illustration", "glossy 3D render", "retro 90s print ad"],
+    "lighting": ["bright studio softbox", "golden-hour morning sun", "neon night", "soft pastel high-key"],
+    "composition": ["macro close-up of the bowl", "lifestyle wide shot", "top-down flat lay", "hero box shot, low angle"]
+  }
+}

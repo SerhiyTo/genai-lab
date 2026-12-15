@@ -1,0 +1,12 @@
+[
+  {"id": "c01_base", "target": null, "value": null},
+  {"id": "c02_flat_vector", "target": "style", "value": "flat vector illustration"},
+  {"id": "c03_3d_render", "target": "style", "value": "glossy 3D render"},
+  {"id": "c04_retro_90s", "target": "style", "value": "retro 90s print ad"},
+  {"id": "c05_neon", "target": "lighting", "value": "neon night"},
+  {"id": "c06_golden_hour", "target": "lighting", "value": "golden-hour morning sun"},
+  {"id": "c07_pastel_high_key", "target": "lighting", "value": "soft pastel high-key"},
+  {"id": "c08_macro_bowl", "target": "composition", "value": "macro close-up of the bowl"},
+  {"id": "c09_lifestyle_wide", "target": "composition", "value": "lifestyle wide shot"},
+  {"id": "c10_flat_lay", "target": "composition", "value": "top-down flat lay"}
+]
